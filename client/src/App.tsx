@@ -1,7 +1,7 @@
-import { HomePage } from './pages/HomePage';
+import { TopClientsPage } from './pages/TopClientsPage';
 
 function App() {
-  return <HomePage />;
+  return <TopClientsPage />;
 }
 
 export default App;
